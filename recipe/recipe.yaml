@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.1"
+  version: "0.4.0"
 
 recipe:
   name: dinrail-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/gbionics/dinrail/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6e08f76e66ca0bc3adb9705aa392f9e95e12e918910f93b2307b8cd080f5b308
+  sha256: 8069ff0093154dca900c40d69b0632e9f489c1528693386598a96eb5947892e9
 
 build:
   number: 0
